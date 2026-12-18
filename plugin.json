@@ -1,0 +1,17 @@
+{
+  "name": "llm-mcp-server-builder-guide",
+  "displayName": "Building Model Context Protocol (MCP) Servers and Tool Contracts (Xây dựng máy chủ Model Context Protocol (MCP) và hợp đồng Tool)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-mcp-server-builder-guide",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Building Model Context Protocol (MCP) Servers and Tool Contracts | Xây dựng máy chủ Model Context Protocol (MCP) và hợp đồng Tool - Thiết kế và triển khai MCP server cung cấp tool có",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-mcp-server-builder-guide (Xây dựng máy chủ Model Context Protocol (MCP) và hợp đồng Tool) to my current task",
+    "Validate inputs and checklist for llm-mcp-server-builder-guide"
+  ]
+}
